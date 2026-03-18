@@ -19,7 +19,7 @@ That's it. Now, all tasks (listed below) run on every `git commit`.
 
 ## Features
 
-1. [PHPCS](https://github.com/squizlabs/PHP_CodeSniffer) with Drupal standard.
+1. [PHPCS](https://github.com/PHPCSStandards/PHP_CodeSniffer) with Drupal standard.
 1. [PHP Lint](http://www.icosaedro.it/phplint/)
 1. [YAML Lint](http://www.yamllint.com/)
 1. [Composer](https://github.com/composer/composer)
